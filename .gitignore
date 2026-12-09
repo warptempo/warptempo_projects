@@ -13,3 +13,6 @@ projects/*/trim/
 projects/*/tmp/
 projects/*/wt*
 projects/*test
+
+# every project's final renders, beside the projects folder
+archive/
